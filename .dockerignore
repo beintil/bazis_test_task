@@ -1,0 +1,6 @@
+bin/
+.git/
+.idea/
+.env
+tmp_models/
+*.md

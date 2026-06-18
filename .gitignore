@@ -1,0 +1,7 @@
+/bin/
+/tmp_models/
+.env
+*.out
+.idea/
+.DS_Store
+/models/
